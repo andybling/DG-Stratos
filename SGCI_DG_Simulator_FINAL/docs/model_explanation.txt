@@ -1,0 +1,19 @@
+
+ECONOMIC MODEL – EXECUTIVE EXPLANATION
+
+This model follows standard banking economics:
+- Assets (Loans) generate PNB
+- Costs consume PNB → RBE
+- Credit risk materializes with delay
+- Capital absorbs unexpected losses
+- Macro shocks affect PD, growth and margins
+
+Scientific references:
+- Freixas & Rochet (Banking Economics)
+- BIS / Basel III
+- NGFS Climate Risk Framework
+
+The DG should use this tool to:
+- Test strategic decisions
+- Understand second-order effects
+- Avoid intuitive but destructive choices
